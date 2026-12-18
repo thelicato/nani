@@ -2,3 +2,6 @@ minimumReleaseAgeExclude:
   - zod@4.6.6
   - seroval@1.6.11
   - seroval@1.6.10
+
+overrides:
+  "semver@>=6.0.0 <6.3.2": 6.3.2
